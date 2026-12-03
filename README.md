@@ -28,9 +28,11 @@
  *   Draw a  two circle of diameter 30 and 40 at a same center on bottom.
  *   Draw a two circle of diameter 30 and 40 at same point of at the vertical line
  *   Draw a line joining the two circle.
- *   Take a dimensions and draw the line  two join
- *    
-
+ *   Take a dimensions and draw the line  join the two circle.
+ *   click the finish sketch.
+ *   And Extrude the diagram.
+   
+  
  <img width="752" height="757" alt="Screenshot 2026-12-01 183744" src="https://github.com/user-attachments/assets/db5884c2-4745-443b-9f36-00099c2772e9" />
 
  
